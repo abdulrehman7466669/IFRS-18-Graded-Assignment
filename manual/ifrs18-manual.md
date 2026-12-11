@@ -5,7 +5,7 @@
 **Status:** Draft for review. Not for conversion to Word until approved.
 **Companion document:** the final paper, *IFRS 18 Presentation and Disclosure in Financial Statements: what it means for Saher Distributors Limited* (`paper/ifrs18-paper.md`), cited as (Paper, §x).
 
-Saher Distributors Limited is a fictional company. Saher figures are in PKR million and come only from `Saher-financial-data.docx`, cited by assignment page, e.g. (ICAP, Saher data, p. 6). Anything else is labelled *illustrative*. FY2026 figures stand in for the FY2027 comparative, because FY2027 has not yet closed (Paper, §9, assumption A5). This manual uses the paper's figures, classifications, judgements (J1–J4) and assumptions (A1–A8) without change. Where the sources are silent and a new judgement is needed, it is marked **Decision required** and listed in section 10.
+Saher Distributors Limited is a fictional company. Saher figures are in PKR million and come only from `Saher-financial-data.docx`, cited by assignment page, e.g. (ICAP, Saher data, p. 6). Anything else is labelled *illustrative*. FY2026 figures stand in for the FY2027 comparative, because FY2027 has not yet closed (Paper, §9, assumption A5). This manual uses the paper's figures, classifications, judgements (J1–J4) and assumptions (A1–A8) without change. Where the sources are silent and a new judgement is needed, it is marked **Approved decision** and listed in section 10 (D1–D5, approved by the user).
 
 This manual covers what to do, in what order, and why. Why IFRS 18 was issued is in the paper (Paper, §2). IFRS 19 and IT systems are out of scope.
 
@@ -55,7 +55,7 @@ This manual covers what to do, in what order, and why. Why IFRS 18 was issued is
 | T12 | **31 May 2027** | Restate Q3 (nine months) FY2027 with C5 reconciliation | Reporting Manager | Comparative for Q3 FY2028 | IFRS 18, para C5; Paper, §8 action 4 |
 | T13 | **31 May 2027** | Adopt OPBDA as the public measure; draft the Adjusted PAT MPM note; Tax Manager sets the tax-effect method (para 123(e)) | CFO; Tax Manager; Audit Committee approval | All FY2028 reports | Paper, §7.2, §8 action 6 |
 | T14 | **30 Jun 2027** | List all written public communications; set up the MPM register with controls | CFO (with Reporting Manager) | All FY2028 reports | Paper, §8 action 7 |
-| T15 | 30 Jun 2027 | FY2027 year end. Annual report under IAS 1, with a note on the expected effect of IFRS 18 (**Decision required**, D4) | Reporting Manager | FY2027 annual (IAS 1) | Section 10, D4 |
+| T15 | 30 Jun 2027 | FY2027 year end. Annual report under IAS 1, with a note on the expected effect of IFRS 18 (**Approved decision**, D4) | Reporting Manager | FY2027 annual (IAS 1) | Section 10, D4 |
 | T16 | **31 Aug 2027** | Restate full-year FY2027 with the C3 reconciliation and the restated cash flow statement | Reporting Manager; Financial Controller | Comparative for FY2028 annual | IFRS 18, paras C2–C3; Paper, §8 action 4 |
 | T17 | **31 Aug 2027** | Build the Q1 FY2028 interim template: headings, subtotals, C4/C5 reconciliations, MPM note | Reporting Manager | Q1 FY2028 onwards | IFRS 18, paras C4–C5; Paper, §8 action 9 |
 | T18 | **31 Aug 2027** | Second Board and Audit Committee briefing: final presentation, WWF policy, covenant, investor message | CFO | — | Paper, §8 action 10 |
@@ -290,7 +290,7 @@ The term loan's 4× test is a simulation (A2). On the IFRS 18 basis it is met at
 | Cash flow policy choice for split interest and dividends | IAS 7, paras 34B–34D, p. A1179–A1180 | Excluded | Only for entities with a specified main business activity |
 | Allocation of comprehensive income to NCI | IFRS 18, para 87 | Excluded | No subsidiaries (A8) |
 | OCI presentation | IFRS 18, paras 86, 88–90 | Considered; outside the paper's scope | The data shows no OCI. Confirm with the full statements |
-| Third statement of financial position | IFRS 18, paras 37–38 | **Decision required** (D2) | Statement of financial position is outside the paper's scope |
+| Third statement of financial position | IFRS 18, paras 37–38 | Not presented unless the balance sheet review finds a material effect (**Approved decision**, D2) | Statement of financial position is outside the paper's scope |
 | Capital management; share capital and reserves; dividends | IFRS 18, paras 126–132 | Considered; carried over unchanged | No IFRS 18 effect identified from the data |
 | Nature-of-expense note in condensed interim reports | IFRS 18, para 5 | Excluded from interims | IFRS 18 applies to condensed interims only for paras 41–45 and 117–125 |
 
@@ -339,7 +339,7 @@ The bridges differ by 20, the WWF moved to income taxes. That 20 is paid within 
 
 Operating cash flow rises by 220. Total cash flow does not change.
 
-**Step 6. Restate the comparative cash flow statement** for FY2027 on the same basis (**Decision required**, D1).
+**Step 6. Restate the comparative cash flow statement** for FY2027 on the same basis (**Approved decision**, D1).
 
 **Step 7. Review the financing-liabilities reconciliation.** Interest paid now falls in financing cash flows. Check that the reconciliation of liabilities arising from financing activities still links to the statement of cash flows (IAS 7, paras 44A–44D, pp. A1182–A1183). No balance data is available.
 
@@ -369,7 +369,7 @@ EY works through a quarterly reporter's first year (EY, *A closer look at IFRS 1
 2. **C5 reconciliation.** Add a table for Q1 FY2027 in the section 4, step 7 format, using the T9 restatement (IFRS 18, para C5).
 3. **Labels and "other".** Apply paras 41–45 to labels and to "other" items (IFRS 18, para 5).
 4. **MPM note.** Include it for any measure used publicly about the quarter, such as Adjusted PAT, with its reconciliation and tax effect (IFRS 18, paras 5, B120).
-5. **Cash flows.** Classify interest and dividends as in section 6, and restate the comparative quarter (**Decision required**, D3).
+5. **Cash flows.** Classify interest and dividends as in section 6, and restate the comparative quarter (**Approved decision**, D3).
 6. **What IFRS 18 does not require.** The para 83 nature note is not required in condensed interims, because para 5 excludes it (IFRS 18, para 5). Whether amended IAS 34 adds anything is unverified (Items I could not verify, item 4).
 7. **Covenant.** If the lender tests the covenant quarterly, report on the agreed basis from T10 (Paper, §7.3).
 
@@ -396,7 +396,7 @@ EY works through a quarterly reporter's first year (EY, *A closer look at IFRS 1
 | 15 | Adopt OPBDA; draft Adjusted PAT MPM note | CFO | 31 May 2027 | ☐ |
 | 16 | Set MPM tax-effect method (B141) | Tax Manager | 31 May 2027 | ☐ |
 | 17 | MPM register and controls over public communications | CFO; Reporting Manager | 30 Jun 2027 | ☐ |
-| 18 | FY2027 annual report: expected-effect note (if D4 approved) | Reporting Manager | 30 Jun 2027 year end; normal timetable | ☐ |
+| 18 | FY2027 annual report: expected-effect note (D4) | Reporting Manager | 30 Jun 2027 year end; normal timetable | ☐ |
 | 19 | Restate FY2027 full year; C3 reconciliation; restated cash flows | Reporting Manager; Financial Controller | 31 Aug 2027 | ☐ |
 | 20 | Q1 FY2028 interim template | Reporting Manager | 31 Aug 2027 | ☐ |
 | 21 | Second Board/Audit Committee briefing; investor message | CFO | 31 Aug 2027 | ☐ |
@@ -439,9 +439,9 @@ Terms the paper defines use the paper's wording. Other terms use IFRS 18 Appendi
 
 ---
 
-## 10. Decisions required from you
+## 10. Approved decisions
 
-These are new judgements where the sources are silent or only indirect. Each gives my judgement, its basis and the alternative.
+These are new judgements where the sources are silent or only indirect. Each gives the judgement, its basis and the alternative. All five were approved as proposed (D1–D5). Apply them as written below.
 
 **D1. Restate the FY2027 cash flow statement on the amended IAS 7 basis.**
 
@@ -466,7 +466,7 @@ These are new judgements where the sources are silent or only indirect. Each giv
 - *Basis:* this is good practice. The IAS 8 requirement on Standards issued but not yet effective is not in the Knowledge folder, so I cannot cite it.
 - *Alternative:* a qualitative statement only.
 
-**D5. Owner mapping.** The paper's owners are mapped to the four roles in the brief (section 2). Please confirm.
+**D5. Owner mapping.** The paper's owners are mapped to the four roles in the brief (section 2). Confirmed.
 
 ---
 
