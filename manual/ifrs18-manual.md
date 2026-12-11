@@ -70,7 +70,7 @@ Why IFRS 18 was issued is in the paper (Paper, §2). IFRS 19 and IT systems are 
 - Treasurer, Head of Investor Relations and Company Secretary → CFO;
 - the WWF assessment → Tax Manager.
 
-The Audit Committee still approves where the paper says so. Statutory filing deadlines are not verified (Items I could not verify, item 5), so report issue dates are "normal timetable".
+The Audit Committee still approves where the paper says so. Statutory filing deadlines are not verified (Items I could not verify, item 4), so report issue dates are "normal timetable".
 
 | # | Date | Task | Owner | Reports affected | Basis |
 |---|---|---|---|---|---|
