@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Moving from IAS 1 to IFRS 18
-**Status:** Draft for discussion (revised after independent review).
+**Status:** Final, revised 11 December 2026 for corrections coordinated with the transition manual review (`manual/manual-review-resolution-log.md`).
 
 Saher Distributors Limited is a fictional company. Saher figures are in PKR million and come only from `Saher-financial-data.docx`, which reproduces ICAP Assignment 1, pp. 5–7. They are cited by assignment page, e.g. (ICAP, Saher data, p. 6). Anything else is labelled *illustrative*. Each conclusion is tagged as **fact**, **judgement**, **illustrative** or **unresolved**; the assumptions are listed in section 9.
 
@@ -68,7 +68,7 @@ The year beginning 1 July 2026 starts before 1 January 2027, so it remains under
 
 FY2027 is therefore prepared twice. Because it is already under way, the ledger must be mapped to categories **before** the quarters are restated (section 8, actions 2 and 4).
 
-IFRS 18 does not generally apply to condensed interim statements, but paras 41–45 and 117–125 still do (IFRS 18, para 5). From Q1 FY2028, each quarterly report needs an MPM note for any measure used in public communications about that quarter (IFRS 18, paras 5, B120). EY works through a quarterly reporter's first year (EY, *A closer look at IFRS 18*, pp. 145–147).
+IFRS 18 does not generally apply to condensed interim statements, but paras 41–45 and 117–125 still do (IFRS 18, para 5). From Q1 FY2028, each quarterly report needs an MPM note for any measure used in public communications about that quarter (IFRS 18, paras 5, B120; IAS 34, para 16A(m)). EY works through a quarterly reporter's first year (EY, *A closer look at IFRS 18*, pp. 145–147).
 
 The data file has no quarterly figures. Each restated FY2027 quarter will move that quarter's treasury and dividend income to investing, and its WWF to income taxes if the WWF policy is confirmed (IFRS 18, paras 53–54, 67, C5).
 
@@ -110,7 +110,7 @@ Tax expense under IAS 12 goes in the income taxes category (IFRS 18, para 67). A
 
 The data gives totals but not the split by line. The ledger mapping (action 2) supplies it. *Unresolved.*
 
-**5.4 Aggregation and labels.** Labels must faithfully represent the items (IFRS 18, para 43). Items with dissimilar characteristics are disaggregated where the information is material (IFRS 18, paras 41–42). "Other" is used only when no more informative label exists. If it is used, it must be described as precisely as possible, and for aggregated immaterial items the entity discloses either that none is material or the nature and amount of the largest (IFRS 18, paras B25–B26). For Saher:
+**5.4 Aggregation and labels.** Labels must faithfully represent the items (IFRS 18, para 43). Items with dissimilar characteristics are disaggregated where the information is material (IFRS 18, paras 41–42). "Other" is used only when no more informative label exists, and the label must then be as precise as possible (IFRS 18, paras B25–B26(a)). If an aggregation of immaterial items is large enough that users might question whether it hides material items, the entity discloses more, for example the nature and amount of the largest item (IFRS 18, para B26(b)). For Saher:
 
 - IAS 1 "other income" and "other expenses" each mix categories, so both are split (section 6.2).
 - The remaining operating items are labelled "other operating income" (scrap 100; vehicle disposal gain 30) and "other operating expenses" (WPPF; exchange loss 25). Each component is disclosed in a note.
@@ -145,8 +145,9 @@ Public use creates a rebuttable presumption that the measure shows management's 
 | Gain on vehicle disposal (proceeds are investing) | (30) | (30) |
 | **Before working capital, interest and tax** | **1,935** | **1,955** |
 | Interest and dividends in operating (−395 + 135 + 40) | (220) | — |
+| **After interest and dividends, before working capital and tax** | **1,715** | **1,955** |
 
-The two bridges differ by 20 because WWF moves to income taxes; it is paid within taxes on income, still operating (IAS 7, para 35). Operating cash flow rises by about 220, before effects not in the data (working capital, tax paid).
+The bridges differ by 240: 220 of interest and dividends leaving operating (395 − 135 − 40), and 20 of WWF no longer deducted. The 20 only moves the WWF payment: on the IFRS 18 basis it is paid within taxes on income, still operating (IAS 7, para 35), instead of flowing through PBT and the WWF payable. Operating cash flow therefore rises by exactly 220. Total cash flow is unchanged: operating +220, investing +175, financing −395.
 
 ## 6. Restated statement of profit or loss
 
@@ -240,10 +241,10 @@ Saher defines EBITDA as operating profit plus depreciation and amortisation (280
 
 | Measure | Listed in para 118? | MPM? | Condition or note |
 |---|---|---|---|
-| OPBDA 1,985 | Yes, 118(b): operating profit before depreciation, amortisation and IAS 36 impairments | No | Only if Saher has no IAS 36 impairments, or adds them back. Impairment data is not provided. |
-| Old EBITDA 2,145, if kept | No: includes investing income and deducts WWF | Yes (IFRS 18, paras 117, 119–120) | Reconcile to OPBDA: 1,985 + 140 + 40 − 20 = 2,145 |
+| OPBDA 1,985 | Yes, 118(b): operating profit before depreciation, amortisation and IAS 36 impairments | No | Only if Saher has no IAS 36 impairments, or adds them back. Impairment data is not provided. Para 118(b) excludes this subtotal from the MPM requirements; it does not require it to be presented. |
+| Old EBITDA 2,145, if kept | No: includes investing income and deducts WWF | Yes (IFRS 18, paras 117, 119–120) | Reconcile to OPBDA: 1,985 + 140 + 40 − 20 = 2,145. OPBDA is not presented, so also reconcile it to operating profit: 1,685 + 280 + 20 = 1,985, without tax or NCI effects for that step (IFRS 18, para B140) |
 | Adjusted PAT | No | Yes | Profit excluding the vehicle gain, net of tax (ICAP, Saher data, p. 6) |
-| Covenant ratio, if published | Ratio, not an MPM (B116) | Numerator only, if it is 2,145 (B117) | Not an MPM if the numerator is OPBDA |
+| Covenant ratio, if published | Ratio, not an MPM (B116(c)) | Numerator only, if it is 2,145 (B117). The denominator, finance costs (410), is a subtotal of only expenses, so not an MPM (B116(a)) | Not an MPM if the numerator is OPBDA |
 
 **The MPM note** (IFRS 18, paras 122–125, B136–B141) for Adjusted PAT, and for old EBITDA if kept:
 
@@ -252,8 +253,8 @@ Saher defines EBITDA as operating profit plus depreciation and amortisation (280
 | Single note; statement that MPMs give management's view and are "not necessarily comparable" with similarly labelled measures of other entities | 122 | Include once, covering all MPMs |
 | Clear label and description, including why the measure is useful | 123(a) | Adjusted PAT: profit excluding gains on vehicle disposals, net of tax. Management to state the reason. |
 | How it is calculated | 123(b) | 1,060 − 30 + tax on 30 |
-| Reconciliation to the most directly comparable subtotal or total | 123(c), B136–B140 | Adjusted PAT to profit for the year (1,060); old EBITDA to OPBDA (1,985) |
-| Income tax effect and non-controlling interest (NCI) effect of each reconciling item | 123(d), B141 | Tax on the 30 gain: not in the data, so not calculated. NCI: the data shows no subsidiaries, so nil (assumption A8). |
+| Reconciliation to the most directly comparable subtotal or total, with the amount for each line item | 123(c), B136–B140 | Adjusted PAT to profit for the year (1,060); old EBITDA to OPBDA (1,985), and OPBDA to operating profit (1,685) (B140) |
+| Income tax effect and non-controlling interest (NCI) effect of each reconciling item | 123(d), B141 | Item-specific tax effects (the 30 gain; and 140, 40, (20) if old EBITDA is kept) are not in the data, so not calculated. NCI: shown as nil on assumption A8 (the data mentions only an associate); to be confirmed. |
 | How the tax effect was determined | 123(e), B141 | State the method: statutory rate, reasonable pro rata, or another more appropriate method |
 | Changes to, additions of, or cessation of an MPM | 124 | Explain the change and the reasons; restate comparatives unless impracticable (IAS 8, paras 50–53) |
 | Impracticability | 125 | Disclose that fact |
@@ -264,7 +265,7 @@ From Q1 FY2028 the same note is needed in quarterly reports for measures used pu
 
 ### 7.3 Loan covenant: a simulation, not confirmed compliance
 
-The data states that the term loan "requires EBITDA to be at least 4 times finance costs" (ICAP, Saher data, p. 6). The loan agreement has not been seen. The simulation below assumes the lender computes EBITDA from the published operating profit as each year's GAAP defines it, and uses the finance costs line (assumption A2). If the agreement fixes definitions at signing ("frozen GAAP"), the ratio stays at 5.23×. *Unresolved.*
+The data states that the term loan "requires EBITDA to be at least 4 times finance costs" (ICAP, Saher data, p. 6). The loan agreement has not been seen. The simulation below assumes the lender computes EBITDA from the published operating profit as each year's GAAP defines it, and uses the finance costs line (assumption A2). If the agreement contains a "frozen GAAP" clause, the ratio stays at 5.23×. Such a clause fixes the covenant's accounting definitions at signing, so later changes in standards do not change the covenant figures. *Unresolved.*
 
 | EBITDA-to-finance-costs ratio (simulated) | IAS 1 basis | IFRS 18 basis (base case) |
 |---|---|---|
@@ -301,6 +302,7 @@ Actions are sequenced so that the ledger is mapped before any figure is restated
 | 8 | Redesign the cash flow statement (section 5.7); dry run on H1 FY2027 | Financial Controller | 30 April 2027 |
 | 9 | Build the Q1 FY2028 interim template (headings, subtotals, C4/C5 reconciliations, MPM note) | Head of Financial Reporting | 31 August 2027 |
 | 10 | Brief the Board and Audit Committee on the profit presentation, WWF policy, covenant simulation and investor message | CFO | 31 January 2027, then 31 August 2027 |
+| 11 | In the FY2027 annual report, disclose that IFRS 18 has been issued but not yet applied, with known or reasonably estimable information on its possible impact (IAS 8, paras 30–31) | Head of Financial Reporting | FY2027 annual report (year ending 30 June 2027) |
 
 ## 9. References
 
@@ -312,6 +314,8 @@ Actions are sequenced so that the ledger is mapped before any figure is restated
 | 2 | S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025 | SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
 | 3 | IAS 7 *Statement of Cash Flows* (as amended by IFRS 18) | IASB | Amended April 2024 | ias-7-statement-of-cash-flows.pdf | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
 | 4 | IAS 12 *Income Taxes*, para 2 and its footnote | IASB | 2026 issued text | — (online; outside the Knowledge folder) | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html |
+| 4a | IAS 8 *Basis of Preparation of Financial Statements*, paras 30–31 | IASB | 2026 issued text | — (online; outside the Knowledge folder) | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html |
+| 4b | IAS 34 *Interim Financial Reporting*, para 16A(m) | IASB | 2026 issued text | — (online; outside the Knowledge folder) | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html |
 | 5 | Saher Distributors Limited data (ICAP Assignment 1 – IFRS 18 Transition, pp. 5–7) | ICAP (assignment material; fictional company) | — | Saher-financial-data.docx | — |
 
 **Secondary sources**
@@ -329,7 +333,7 @@ Actions are sequenced so that the ledger is mapped before any figure is restated
 - **IFRS 18:** cited by paragraph, as the brief requires. The Knowledge PDF's text was extracted and each cited paragraph was read in context. The PDF has no extractable printed page numbers, so pages are not given.
 - **IAS 7:** read directly from the Knowledge PDF; the page numbers given are the printed ones.
 - **S.R.O., ICAP report and EY guide:** read from the Knowledge folder.
-- **IAS 12:** read online from the IFRS Foundation's 2026 issued text.
+- **IAS 12, IAS 8 and IAS 34:** read online from the IFRS Foundation's 2026 issued text.
 - **Saher figures:** from the .docx only.
 
 **Spot-check of cited paragraphs** (wording confirmed in the source):
@@ -353,6 +357,8 @@ Actions are sequenced so that the ledger is mapped before any figure is restated
 | IFRS 18.C1–C5, C8 | Effective date, transition, reconciliations, interim; supersedes IAS 1 | §1, §3, §4 |
 | IAS 7.10, 18(b), 20, 33A, 34A, 35, 64 (pp. A1174–A1186) | IFRS 18 links; indirect method from operating profit; interest, dividend and tax classification | §3, §5.7 |
 | IAS 12.2 | Income taxes are taxes based on taxable profits; others fall under IAS 37 | §6.3 |
+| IFRS 18.B116(a), B140 | Expense-only subtotals are not MPMs; reconciling to an unpresented subtotal | §7.2 |
+| IAS 8.30–31; IAS 34.16A(m) | Disclosure of a Standard issued but not yet applied; MPM disclosures in interim reports | §4, §8 |
 
 ### Assumptions and their status
 
