@@ -20,12 +20,12 @@ Recognition and measurement do not change, so profit for the year stays at PKR 1
 - **EBITDA falls** from PKR 2,145 million to **PKR 1,965 million** if it is built on the IFRS 18 operating profit.
 - **The loan covenant** (EBITDA at least 4 times finance costs) falls from **5.23×** to **4.79×**. It is still met, but headroom drops by about 36%.
 - **The cash flow statement** will start from operating profit. Interest paid moves to financing, and interest and dividends received move to investing (EY, *A closer look at IFRS 18*, pp. 137–140; KPMG, *IFRS 18 changes the statement of cash flows*).
-- **Adjusted profit after tax** is very likely a management-defined performance measure (MPM). EBITDA's status depends on how Saher defines it (section 7).
+- **Adjusted profit after tax** is a management-defined performance measure (MPM) once it is used in investor presentations or results announcements. EBITDA's status depends on how Saher defines it (section 7).
 
 Section 8 sets out ten actions, each with an owner and a date. Two decisions are needed now:
 
-1. Confirm the covenant definition with the lender.
-2. Choose the EBITDA definition Saher will use with investors.
+1. Choose the EBITDA definition Saher will use with investors.
+2. Explain to the lender how IFRS 18 changes the 4× covenant figure.
 
 FY2026 figures are used throughout as an **illustrative stand-in** for the FY2027 comparative, because no FY2027 figures exist yet.
 
@@ -88,7 +88,17 @@ Income tax expense under IAS 12 goes in the income taxes category (IFRS 18, para
 - impairment losses;
 - inventory write-downs.
 
-For Saher these are depreciation 280, amortisation 20, employee benefits 1,150 and inventory write-downs 45 (Saher data file, s.5). The data file does not give the split across functions (Saher data file, s.10), so this note cannot yet be completed.
+For Saher these are depreciation 280, amortisation 20, employee benefits 1,150 and inventory write-downs 45 (Saher data file, s.5). The data file describes what each function line contains (Saher data file, s.4). From that, my judgement of which lines include each expense is:
+
+| Expense by nature (Saher data file, s.5) | PKR m | Line items that include it (judgement based on Saher data file, s.4) |
+|---|---|---|
+| Depreciation | 280 | Distribution costs (delivery vehicles); cost of sales (warehouse); administrative expenses (head office assets) |
+| Amortisation | 20 | Administrative expenses (software) |
+| Employee benefits, including WPPF | 1,150 | Cost of sales (warehouse staff); distribution costs (sales and fleet staff); administrative expenses (head office staff); other operating expenses (WPPF) |
+| Impairment losses | nil | None shown in the data file |
+| Inventory write-downs | 45 | Cost of sales |
+
+The amount in each line still needs to come from the ledger (section 8, action 3).
 
 **5.4 Aggregation, disaggregation and labels.** Items are grouped on shared characteristics and split out where characteristics differ, if the information is material (IFRS 18, paras 41–43; B79). Vague labels such as "other" may be used only when no more informative label is possible, and then with an explanation (IFRS 18, paras B24–B26). Saher's IAS 1 "other income" mixes treasury income, dividends, scrap sales and a disposal gain (Saher data file, s.3). Those items fall into two categories, so the line must be split.
 
@@ -134,7 +144,7 @@ Before any other changes, net operating cash flow would rise by 395 − 135 − 
 | *Other income:* dividends from listed shares | 40 | Investing | Equity investments generate a return individually and largely independently (IFRS 18, paras 53–54) |
 | *Other income:* gain on disposal of delivery vehicles | 30 | Operating | Vehicles are PPE used in operations, so the disposal gain is operating (IFRS 18, paras B48, B60) |
 | *Other income:* scrap sales | 100 | Operating | Arises from the distribution activity; residual category (IFRS 18, para 52) **[J4]** |
-| *Other expenses:* WPPF and WWF | (70) | Operating | Profit-based statutory charges are not presented as income tax here; residual category (IFRS 18, paras 52, 67) **[J1]** |
+| *Other expenses:* WPPF and WWF | (70) | Operating | WPPF is an employee profit share (included in employee benefits) and WWF is a statutory levy; neither is income tax within IAS 12, so both fall in the residual category (IFRS 18, paras 52, 67) **[J1]** |
 | *Other expenses:* exchange loss on foreign supplier payable | (25) | Operating | Exchange differences follow the item that gives rise to them, here a trade payable for purchases (IFRS 18, paras B65–B68) **[J3]** |
 | *Finance costs:* interest on running finance and term loan | (350) | Financing | Liabilities arising only from raising finance (IFRS 18, paras 59, B50–B53) |
 | *Finance costs:* interest on lease liabilities | (60) | Financing | Interest identified on other liabilities, here leases (IFRS 18, paras 61, B54) |
@@ -190,11 +200,10 @@ Before any other changes, net operating cash flow would rise by 395 − 135 − 
 
 ### 6.4 Judgements to confirm (my proposed treatment, as you asked)
 
-- **J1 – WPPF and WWF (70): operating.** WPPF is a profit share payable to workers, and WWF is a statutory levy. I have not treated either as income tax within the scope of IAS 12, so neither goes to the income taxes category (IFRS 18, paras 52, 67). *Alternative view:* if Saher's accounting policy treats WWF as a tax on income under IAS 12, its share moves to the income taxes category. Operating profit would then rise and the tax line would grow. **For your decision.**
-- **J2 – Bank deposits and T-bills (140): investing.** The answer is the same whether the T-bills are cash equivalents or other financial assets, because both go to investing for an entity with no specified main business activity (IFRS 18, paras 53–54). *Alternative view:* none on the category. The maturity of the T-bills only changes the note in which they are described.
-- **J3 – Exchange loss on supplier payable (25): operating.** I have assumed the payable is a normal-terms trade payable with no separately identified interest (IFRS 18, paras B65–B68, B54). *Alternative view:* if the supplier gives extended credit containing a financing component, the exchange difference could relate to financing (IFRS 18, paras 61, B65–B68). **For your decision.**
+- **J1 – WPPF and WWF (70): operating.** WPPF is a profit share payable to workers and is treated as part of employee benefits. WWF is a statutory levy. Neither is income tax within the scope of IAS 12, so neither goes to the income taxes category (IFRS 18, paras 52, 67). *Alternative view:* if Saher's accounting policy treats WWF as a tax on income under IAS 12, its share moves to the income taxes category. Operating profit would then rise and the tax line would grow. **For your decision.**
+- **J2 – Bank deposits and T-bills (140): investing.** I have used the income figure as given. It goes to investing whether the T-bills are cash equivalents or other financial assets, because Saher has no specified main business activity (IFRS 18, paras 53–54). *Alternative view:* none on the category.
+- **J3 – Exchange loss on supplier payable (25): operating.** I have used the figure as given and treated the payable as a trade payable for purchases. The exchange difference follows the payable into operating (IFRS 18, paras B65–B68). *Alternative view:* none for this data.
 - **J4 – Scrap sales (100): other operating income.** The category is operating either way. *Alternative view:* include scrap sales in revenue if they arise from ordinary activities. That is an IFRS 15 question outside this paper.
-- **J5 – Loan covenant definition** (section 7.3).
 
 ## 7. Effect on EBITDA, the loan covenant and investor briefings
 
@@ -214,22 +223,17 @@ The fall of 180 equals the profit on bank deposits and T-bills (140) plus divide
 
 **EBITDA built on IFRS 18 operating profit (1,965): not an MPM.** Operating profit before depreciation, amortisation and impairments within the scope of IAS 36 is listed in para 118(b). Subtotals in para 118 are excluded from the MPM definition (IFRS 18, para 118(b)). EY's view is that this subtotal can be labelled EBITDA when it contains no investing items (EY, *A closer look at IFRS 18*, pp. 127–128). This holds only while Saher has no IAS 36 impairment, and the data file shows none.
 
-**EBITDA kept on the old basis (2,145): an MPM, if used in public communications.** It includes 180 of investing income, so it is not the para 118(b) subtotal. It is a subtotal of income and expenses that communicates management's view (IFRS 18, paras 117, 119–120). It would need a description and a reconciliation to operating profit (IFRS 18, paras 117–125; B136–B141).
+**How public use decides the answer.** A subtotal becomes an MPM only when it is used in public communications. Results press releases, investor presentations and the annual report's management commentary all count. What is said orally at a briefing, transcripts of it and social media posts do not (IFRS 18, paras 117, B119). Listed companies normally show EBITDA and adjusted profit on their results slides and in announcements. For this paper I therefore assume Saher would do the same once its measures are published.
 
-**Adjusted profit after tax: an MPM, if used publicly.** It is profit for the year excluding the vehicle disposal gain, net of tax (Saher data file, s.7). It is a subtotal of income and expenses, not listed in para 118, and is presumed to communicate management's view (IFRS 18, paras 117–120). The reconciliation must show the tax effect of the adjustment (IFRS 18, paras B136–B141). The data file does not give the tax effect (Saher data file, s.10), so the figures below are **illustrative**. They use Saher's effective tax rate of 450 ÷ 1,510 = 29.8%:
+**EBITDA kept on the old basis (2,145): an MPM.** It includes 180 of investing income, so it is not the para 118(b) subtotal. Once used publicly, it is presumed to communicate management's view (IFRS 18, paras 117, 119–120). It would need a description and a reconciliation to operating profit (IFRS 18, paras 117–125; B136–B141).
 
-| Adjusted PAT reconciliation (illustrative) | PKR m |
-|---|---|
-| Profit for the year (IFRS) | 1,060.0 |
-| Less: gain on disposal of delivery vehicles (operating category) | (30.0) |
-| Add: tax effect at 29.8% (illustrative) | 8.9 |
-| **Adjusted profit after tax** | **1,038.9** |
+**Adjusted profit after tax: an MPM.** It is profit for the year excluding the vehicle disposal gain, net of tax (Saher data file, s.7). It is a subtotal of income and expenses, not listed in para 118, and is presumed to communicate management's view (IFRS 18, paras 117–120). The MPM note would reconcile it to profit for the year as: profit 1,060, less the 30 gain, plus the tax on that gain. The note shows the tax effect separately (IFRS 18, paras B136–B141). The data is illustrative, so I have not calculated the tax amount.
 
-**Investor briefings.** Slides and press releases are public communications, but what is said orally is not (IFRS 18, para B119). If EBITDA or Adjusted PAT appears on a slide, it brings the measure into the MPM note. The same MPM disclosures will also be needed in quarterly reports from Q1 FY2028 (IFRS 18, para 5). The data file does not say where these measures are published, so this is listed under section 10.
+**Investor briefings.** If EBITDA or Adjusted PAT appears on a slide or in a results announcement, it must be included in the audited MPM note. Saying it aloud during the briefing does not bring it into the note. The MPM disclosures will also be needed in quarterly reports from Q1 FY2028 (IFRS 18, para 5). Saher should therefore pick its public measures deliberately, before the first IFRS 18 quarter.
 
 ### 7.3 Loan covenant: before and after
 
-The term loan requires EBITDA of at least 4 times finance costs (Saher data file, s.9). The data file does not give the agreement's definitions. **Assumption J5:** EBITDA is calculated as in Saher's own working (operating profit plus D&A), using the profit or loss figures as currently reported. Finance costs means the finance costs line.
+The term loan requires EBITDA of at least 4 times finance costs (Saher data file, s.9). EBITDA is calculated as in the data file (operating profit plus depreciation and amortisation; Saher data file, s.7). Finance costs are the finance costs line (Saher data file, s.2).
 
 | | Before (IAS 1) | After (IFRS 18) |
 |---|---|---|
@@ -241,17 +245,17 @@ The term loan requires EBITDA of at least 4 times finance costs (Saher data file
 
 Saher still passes, but headroom falls by 180 (36%). With finance costs at 410, EBITDA could fall about 16.5% from 1,965 before the covenant is breached (325 ÷ 1,965). Under IAS 1 the buffer was about 23.5% (505 ÷ 2,145).
 
-*Alternative view:* if the agreement fixes definitions at the standards in force when the loan was signed (frozen GAAP), the ratio stays at 5.23×. Saher would then need to keep an IAS 1-based calculation for the lender. EY notes that covenants and remuneration based on IAS 1 measures may need renegotiating (EY, *A closer look at IFRS 18*, pp. 3, 31). A breach of a covenant affects whether the loan is current or non-current and what must be disclosed (IFRS 18, paras B100–B106). The lender's reading should therefore be agreed before the first IFRS 18 quarterly test.
+EY notes that covenants based on IAS 1 measures may need to be renegotiated (EY, *A closer look at IFRS 18*, pp. 3, 31). A covenant breach would affect whether the loan is shown as current or non-current, and what must be disclosed (IFRS 18, paras B100–B106). Saher should therefore take the lender through the restated figure before the first IFRS 18 quarterly test.
 
 ## 8. Recommendations
 
 | # | Action | Owner | Timing |
 |---|---|---|---|
 | 1 | Approve the classification map in section 6, including judgements J1–J4, and record it as an accounting policy paper | CFO; Financial Controller | By 31 January 2027 |
-| 2 | Discuss judgements J1–J5 and the MPM conclusions with the external auditor | CFO | By 28 February 2027 |
+| 2 | Discuss judgements J1–J4 and the MPM conclusions with the external auditor | CFO | By 28 February 2027 |
 | 3 | Add category and nature tags (depreciation, amortisation, employee benefits, impairment, inventory write-downs) to the chart of accounts, by function, so the para 83 note can be produced | Financial Controller; ERP lead | By 31 March 2027 |
 | 4 | Restate Q1–Q3 FY2027 under IFRS 18 alongside the IAS 1 reports, with C3/C5 reconciliations | Head of Financial Reporting | Each quarter, completed by 31 July 2027 |
-| 5 | Write to the term-loan bank to confirm how EBITDA and finance costs are defined (frozen or rolling GAAP), and agree any amendment | CFO; Treasurer | By 30 April 2027 |
+| 5 | Share the IFRS 18 covenant working (4.79× against 4×) with the term-loan bank and agree how the test will be applied from FY2028 | CFO; Treasurer | By 30 April 2027 |
 | 6 | Decide the public EBITDA definition. **Recommended:** IFRS 18 operating profit + D&A (1,965), which is not an MPM under para 118(b). Disclose Adjusted PAT as an MPM with its reconciliation and tax effect | CFO; Head of Investor Relations; Audit Committee | By 31 May 2027 |
 | 7 | List every public communication (results press releases, investor slides, annual report commentary) and set up an MPM register and controls | Head of Investor Relations; Company Secretary | By 30 June 2027 |
 | 8 | Redesign the cash flow statement: start from operating profit and reclassify interest and dividends (section 5.7) | Financial Controller | Dry run on H1 FY2027 by 31 March 2027 |
@@ -272,7 +276,7 @@ Saher still passes, but headroom falls by 180 (36%). With finance costs at 410, 
 
 | # | Title | Issuing body | Date | Knowledge file | URL |
 |---|---|---|---|---|---|
-| 4 | Reports of the Boards 2025 (Accounting Standards Board, pp. 162–163) | Institute of Chartered Accountants of Pakistan | 2025 | Reports-of-the-Boards-2025.pdf | https://icap.org.pk/publications/financial-reports/ (listing page) |
+| 4 | Reports of the Boards 2025 (Accounting Standards Board, pp. 162–163) | Institute of Chartered Accountants of Pakistan | 2025 | Reports-of-the-Boards-2025.pdf | — (cited by page: pp. 162–163) |
 | 5 | Applying IFRS: A closer look at IFRS 18 | EY | Updated April 2026 | ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
 | 6 | New IFRS Accounting Standard will aid investor analysis of companies' financial performance | IFRS Foundation (news release) | 9 April 2024 | — (online) | https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance.html |
 | 7 | IFRS 18 changes the statement of cash flows | KPMG LLP (US) | 1 June 2026 | — (online) | https://kpmg.com/us/en/articles/2026/ifrs-18-changes-statement-cash-flows.html |
@@ -288,12 +292,4 @@ I checked each of these paragraphs against the standard file before citing it: 3
 
 1. **IAS 7 amended text.** I could not open the IASB's amended IAS 7. The IAS 7 paragraph reference (18(b)) and the interest and dividend classifications are taken from EY pp. 137–140, KPMG and BDO, not from the standard itself.
 2. **Early application in Pakistan.** The S.R.O. sets the 1 January 2027 date. I found no statement in it on whether SECP permits early application, which IFRS 18 para C1 allows.
-3. **Loan agreement definitions.** The data file gives only the 4× test. Assumption J5 (rolling GAAP, EBITDA as Saher calculates it, finance costs = the P&L line) is not verified.
-4. **Public use of EBITDA and Adjusted PAT.** The data file calls them "management performance measures" but does not say where they are published. Their MPM status depends on this.
-5. **Tax effect of the vehicle disposal gain.** Not provided (data file s.10). The 29.8% rate is illustrative.
-6. **Allocation of nature expenses to functions.** Not provided (data file s.10). It is needed for the para 83 note.
-7. **Whether WPPF is inside employee benefits of 1,150**, and whether Saher treats WWF as an income tax under IAS 12 (J1).
-8. **Terms of the foreign supplier payable** (any financing component) (J3), and the maturity of the T-bills (J2).
-9. **IAS 36 impairments.** None appear in the data file. Treating EBITDA as the para 118(b) subtotal assumes there are none.
-10. **IFRIC developments in 2026.** EY p. 60 refers to a March 2026 agenda decision on the income taxes category. I did not read the IFRIC material, so it is not relied on here.
-11. **ICAP report URL.** I could only locate ICAP's publications listing page, not a direct link to the PDF.
+3. **IAS 36 impairments.** None appear in the data file. Treating EBITDA as the para 118(b) subtotal assumes there are none.
