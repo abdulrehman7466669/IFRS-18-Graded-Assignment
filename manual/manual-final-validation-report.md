@@ -122,7 +122,7 @@ None of these was estimated.
 **Check 7 detail.**
 
 - **Parts:** timetable §2; mapping §3; restatement §4; notes §5; cash flow §6; quarterly §7; checklist §8 (task, owner, deadline, ☐); glossary §9.
-- **Word count:** 4,274 prose words excluding tables, references and the unverified items; 4,495 including those (recounted 12 December 2026, after the status-line edit). Both are within 3,000–4,500.
+- **Word count:** 4,272 prose words excluding tables, references and the unverified items; 4,493 including those (recounted 12 December 2026, after the reviewer-role and para 83 timing edits; the Word file was rebuilt the same day and rechecked: 1,728 text units, 0 missing; 110/110 citations; 33/33 tables; 23/23 headings). Both are within 3,000–4,500.
 - **References and unverified items:** both present.
 
 ## 5. Implementation readiness

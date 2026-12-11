@@ -24,8 +24,8 @@ Why IFRS 18 was issued is in the paper (Paper, §2). IFRS 19 and IT systems are 
 | Role | Prepares | Reviews | Approves |
 |---|---|---|---|
 | CFO | Covenant memo; Board papers | Policy paper; MPM register | Every output; every report before issue |
-| Financial Controller | Ledger mapping; para 83 matrix; cash flow workbook; balance sheet assessment | Restatement workbook; interim templates | — |
-| Reporting Manager | Restatement workbook; C3/C5 reconciliations; notes; interim templates; MPM register | Para 83 matrix; cash flow workbook | — |
+| Financial Controller | Ledger mapping; para 83 matrix; cash flow workbook; balance sheet assessment | Restatement workbook; notes; interim templates | — |
+| Reporting Manager | Restatement workbook; C3/C5 reconciliations; notes; interim templates; MPM register | Ledger mapping; para 83 matrix; cash flow workbook | — |
 | Tax Manager | WWF IAS 12 memo; WPPF/WWF split; MPM tax effects | Tax lines in every workbook | — |
 
 **Evidence file.** Keep each output under its reference: E1 policy paper; E2 WWF memo with legal opinion; E3 ledger mapping; E4 restatement workbook; E5 para 83 matrix; E6 MPM register; E7 covenant memo and loan extract; E8 cash flow workbook; E9 interim templates; E10 auditor correspondence; E11 Board and Audit Committee minutes; E12 balance sheet assessment.
@@ -317,7 +317,7 @@ For each total, it gives the amount in each operating line item and lists any li
 **Procedure (E5).**
 
 1. The Financial Controller extracts each nature total from the para 83 tags in E3.
-2. The Financial Controller allocates each total to the function lines in the matrix below. The data does not give the split (Saher-financial-data.docx, section 10, data limitations; Paper, §5.3) [U].
+2. The Financial Controller allocates each total to the function lines in the matrix below by T6, filling the "ledger" cells. The data does not give the split (Saher-financial-data.docx, section 10, data limitations; Paper, §5.3) [U].
 3. The Financial Controller lists any non-operating line that contains a nature amount, for example depreciation in a line outside operating.
 4. **Controls.** Each row must add to its nature total. Each column must not exceed its function line. Impairment and write-down rows show reversals separately where they occur.
 5. If the impairment row is blank because no data was captured, it cannot be presented as nil. Escalate to the CFO, because OPBDA's para 118(b) status depends on it (section 5.4).
@@ -349,7 +349,7 @@ For each function line, describe the nature of the expenses it contains (IFRS 18
 
 ### 5.4 Management-defined performance measures (paras 117–125, B113–B141)
 
-**Step 1. Run the public-communications control every reporting period (E6)** [R]/[M]. The Reporting Manager lists every written public communication for the period: results announcements, investor presentations, management commentary, press releases. Oral communications, their transcripts and social-media posts are excluded (IFRS 18, para B119). Only communications related to the reporting period count. If Saher routinely issues them after its financial statements [A], the previous period's communications are used. A measure used last period may be dropped only on evidence that it will not be used this period, and dropping it is a para 124 change (IFRS 18, paras B121–B122). New measures go to the CFO before approval.
+**Step 1. Run the public-communications control every reporting period (E6)** [R]/[M]. The Reporting Manager lists every written public communication for the period: results announcements, investor presentations, management commentary, press releases. Oral communications, their transcripts and social-media posts are excluded (IFRS 18, para B119). Only communications related to the reporting period count. If Saher routinely issues them after its financial statements [A], the previous period's communications are used. A measure used last period may be dropped only on evidence that it will not be used this period, and dropping it is a para 124 change (IFRS 18, paras B121–B122).
 
 **Step 2. Test each measure** [R]:
 

@@ -120,6 +120,11 @@ Sections 1–6 above record the state after the external review and are kept as 
 
 - **Coordinated corrections.** Nine corrections (P1–P9) were made to the paper during the manual review. They are listed in `manual/manual-review-resolution-log.md`. No figure, assumption (A1–A8), judgement (J1–J4) or recommendation changed.
 - **Status.** The paper's status line now reads final, revised 11 December 2026. It is no longer a discussion draft.
-- **Word count.** 2,941 prose words, excluding tables and §9 onward (same method as check 9). This is within the 2,000–3,000 range.
-- **Word conversion.** `paper/ifrs18-paper.docx` was built from the revised Markdown. Checked by `verify.js`: 701 text units, 0 missing; 103/103 citations; 16/16 tables; 17/17 headings. Word opened the file: 17 pages; the table of contents has 17 entries.
+- **Word count.** 2,977 prose words, excluding tables and §9 onward (same method as check 9). This is within the 2,000–3,000 range.
+- **Word conversion.** `paper/ifrs18-paper.docx` was rebuilt from the revised Markdown on 12 December 2026. Checked by `verify.js`: 695 text units, 0 missing; 104/104 citations; 16/16 tables; 17/17 headings. Word opened the file: 17 pages; the table of contents has 17 entries.
+- **Citation corrections, 12 December 2026.**
+  - The four SECP citations now give the page (S.R.O. 2444(I)/2025, p. 1).
+  - §2 now cites the IASB's three concerns to the EY guide, p. 5 (summarising IFRS 18.BC3), a Knowledge file. The online IFRS Foundation news release and the statistic that rested only on it were removed.
+  - The MPM-change row in §7.2 now cites IFRS 18, paras 124–125, in place of IAS 8, paras 50–53, which had not been read.
+  - The executive summary states the headroom fall as 31.7%, matching §7.3.
 - **Sources outside the Knowledge folder.** IAS 8 (paras 28(f), 30–31) and IAS 34 (para 16A(m)) are now also cited from the online 2026 issued text, as well as IAS 12.2. The input list above is out of date on this point.

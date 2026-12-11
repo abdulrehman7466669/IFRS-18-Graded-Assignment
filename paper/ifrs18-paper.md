@@ -10,7 +10,7 @@ Saher Distributors Limited is a fictional company. Saher figures are in PKR mill
 
 ## 1. Executive summary
 
-IFRS 18 replaces IAS 1 (IFRS 18, para C8). In Pakistan, SECP has notified that IAS 1 is replaced by IFRS 18 for annual reporting periods beginning on or after 1 January 2027 (SECP, S.R.O. 2444(I)/2025). Saher's year ends on 30 June (ICAP, Saher data, pp. 5–6), so:
+IFRS 18 replaces IAS 1 (IFRS 18, para C8). In Pakistan, SECP has notified that IAS 1 is replaced by IFRS 18 for annual reporting periods beginning on or after 1 January 2027 (SECP, S.R.O. 2444(I)/2025, p. 1). Saher's year ends on 30 June (ICAP, Saher data, pp. 5–6), so:
 
 - **First IFRS 18 annual period:** the year ending **30 June 2028**.
 - **Restated comparative:** the year ending **30 June 2027**, with each line reconciled from IAS 1 (IFRS 18, paras C2–C3).
@@ -22,25 +22,25 @@ IFRS 18 changes presentation, not recognition or measurement (section 3), so pro
   - profit on bank deposits and T-bills (140) and dividends (40) move to investing (IFRS 18, paras 53–54) — *judgement, high confidence*;
   - Workers' Welfare Fund (WWF), *illustratively* 20 of the combined 70, moves to income taxes. This is management's policy position. It holds only if WWF is a tax "based on taxable profits" (IAS 12, para 2; IFRS 18, para 67), which this paper could not confirm. If WWF is not an IAS 12 tax, it stays operating and operating profit is 1,665 (section 6.3).
 - **Operating profit before depreciation and amortisation (OPBDA)** is 1,685 + 300 = **1,985**, against IAS 1 "EBITDA" of 2,145. The new subtotal should not be called EBITDA, because it excludes Saher's investing income (section 7.1).
-- **Simulated loan covenant.** The term loan's EBITDA-to-finance-costs ratio (minimum 4.0×) moves from **5.23×** to **4.84×** if the lender measures EBITDA on the IFRS 18 basis. Headroom falls by about 32%. This is a simulation: the loan agreement's definitions have not been seen.
+- **Simulated loan covenant.** The term loan's EBITDA-to-finance-costs ratio (minimum 4.0×) moves from **5.23×** to **4.84×** if the lender measures EBITDA on the IFRS 18 basis. Headroom falls by 31.7%, from 505 to 345. This is a simulation: the loan agreement's definitions have not been seen.
 - **Cash flows.** The indirect method starts from operating profit. Interest paid moves to financing, and interest and dividends received move to investing (IAS 7, paras 18(b), 34A).
 - **Management-defined performance measures (MPMs).** Adjusted profit after tax is an MPM. OPBDA of 1,985 is not, provided Saher has no IAS 36 impairment. The old EBITDA of 2,145 would be an MPM if Saher kept using it publicly (IFRS 18, paras 117–118(b)).
 
 **Decisions required from management:**
 
-1. Confirm, with the auditor, whether WWF is an IAS 12 income tax.
-2. Adopt OPBDA (1,985) as the public measure.
-3. Obtain the loan agreement's definitions before discussing the 4.84× simulation with the lender.
+1. Confirm, with the auditor, whether WWF is an IAS 12 income tax (CFO; 31 March 2027; actions 1 and 3).
+2. Adopt OPBDA (1,985) as the public measure (CFO, with the Audit Committee; 31 May 2027; action 6).
+3. Obtain the loan agreement's definitions before discussing the 4.84× simulation with the lender (CFO; 30 April 2027; action 5).
 
 FY2026 figures are an **illustrative stand-in** for the FY2027 comparative, because no FY2027 figures exist yet.
 
 ## 2. Why IFRS 18
 
-The IASB gave three reasons (IFRS Foundation, *New IFRS Accounting Standard will aid investor analysis*, 9 April 2024):
+The IASB targeted three concerns raised by users of financial statements (EY, *A closer look at IFRS 18*, p. 5, summarising IFRS 18.BC3):
 
-- **Comparability.** Companies chose their own subtotals. In an IASB study of 100 companies, more than 60 reported operating profit, using at least nine different calculations. IFRS 18 introduces defined categories and required subtotals (IFRS 18, paras 47, 69–72).
+- **Comparability.** Subtotals in the statement of profit or loss were not sufficiently comparable across entities. IFRS 18 introduces defined categories and required subtotals (IFRS 18, paras 47, 69–72).
 - **Transparency of management measures.** Adjusted measures were published with little explanation. IFRS 18 brings them into the audited notes (IFRS 18, paras 117–125).
-- **Grouping of information.** Information was often too summarised or too detailed. IFRS 18 sets principles for aggregation and disaggregation (IFRS 18, paras 41–43, B24–B26).
+- **Grouping of information.** Aggregation and disaggregation were applied inconsistently, so useful information was omitted or obscured. IFRS 18 sets principles for aggregation and disaggregation (IFRS 18, paras 41–43, B24–B26).
 
 ICAP's Accounting Standards Board consulted in Karachi, Lahore and Islamabad and recommended adopting IFRS 18 from the IASB's effective date. ICAP's Council approved this in August 2025 and recommended it to SECP (ICAP, *Reports of the Boards 2025*, pp. 162–163). Saher illustrates the comparability problem: its IAS 1 "operating profit" of 1,845 includes treasury and dividend income (ICAP, Saher data, pp. 6–7).
 
@@ -50,13 +50,13 @@ ICAP's Accounting Standards Board consulted in Karachi, Lahore and Islamabad and
 
 **Recognition and measurement.** IFRS 18 does not change recognition or measurement, which stay in other Standards (IFRS 18, para 4). Added line items and subtotals use amounts recognised and measured under those Standards (IFRS 18, para 24(a)). Amounts therefore move between lines and categories, and total profit is unchanged, as section 6.2 shows. *Judgement.*
 
-**Pakistan.** S.R.O. 2444(I)/2025 was issued on 12 December 2025 under section 510 read with section 225(1) of the Companies Act 2017. It partially modifies S.R.O. 633(I)/2014, replacing IAS 1 with IFRS 18 and IFRS 19 for annual periods beginning on or after 1 January 2027 (SECP, S.R.O. 2444(I)/2025). Saher is listed on the Pakistan Stock Exchange (ICAP, Saher data, pp. 5–6). It cannot use IFRS 19, which the S.R.O. limits to unlisted subsidiaries without public accountability (SECP, S.R.O. 2444(I)/2025).
+**Pakistan.** S.R.O. 2444(I)/2025 was issued on 12 December 2025 under section 510 read with section 225(1) of the Companies Act 2017. It partially modifies S.R.O. 633(I)/2014, replacing IAS 1 with IFRS 18 and IFRS 19 for annual periods beginning on or after 1 January 2027 (SECP, S.R.O. 2444(I)/2025, p. 1). Saher is listed on the Pakistan Stock Exchange (ICAP, Saher data, pp. 5–6). It cannot use IFRS 19, which the S.R.O. limits to unlisted subsidiaries without public accountability (SECP, S.R.O. 2444(I)/2025, p. 1).
 
 **IAS 7.** IFRS 18's amendments to IAS 7 apply when IFRS 18 is applied (IAS 7, para 64, p. A1186). IAS 7 also applies IFRS 18's general requirements in paras 9–43 and 113–114 (IAS 7, para 10, p. A1174).
 
 ## 4. First application to Saher, including quarterly reports
 
-The year beginning 1 July 2026 starts before 1 January 2027, so it remains under IAS 1. The first year beginning on or after that date starts on 1 July 2027 (SECP, S.R.O. 2444(I)/2025; IFRS 18, para C1).
+The year beginning 1 July 2026 starts before 1 January 2027, so it remains under IAS 1. The first year beginning on or after that date starts on 1 July 2027 (SECP, S.R.O. 2444(I)/2025, p. 1; IFRS 18, para C1).
 
 | Period | Basis | Requirement |
 |---|---|---|
@@ -147,7 +147,7 @@ Public use creates a rebuttable presumption that the measure shows management's 
 | Interest and dividends in operating (−395 + 135 + 40) | (220) | — |
 | **After interest and dividends, before working capital and tax** | **1,715** | **1,955** |
 
-The bridges differ by 240: 220 of interest and dividends leaving operating (395 − 135 − 40), and 20 of WWF no longer deducted. The 20 only moves the WWF payment: on the IFRS 18 basis it is paid within taxes on income, still operating (IAS 7, para 35), instead of flowing through PBT and the WWF payable. Operating cash flow therefore rises by exactly 220. Total cash flow is unchanged: operating +220, investing +175, financing −395.
+The bridges differ by 240. Of this, 220 is interest and dividends leaving operating (395 − 135 − 40). The other 20 is WWF, which is no longer deducted before operating profit. It does not change operating cash flow: the WWF payment simply moves into taxes on income paid, which stay in operating (IAS 7, para 35, p. A1180). Operating cash flow therefore rises by exactly 220. Total cash flow is unchanged: operating +220, investing +175, financing −395.
 
 ## 6. Restated statement of profit or loss
 
@@ -244,7 +244,7 @@ Saher defines EBITDA as operating profit plus depreciation and amortisation (280
 | OPBDA 1,985 | Yes, 118(b): operating profit before depreciation, amortisation and IAS 36 impairments | No | Only if Saher has no IAS 36 impairments, or adds them back. Impairment data is not provided. Para 118(b) excludes this subtotal from the MPM requirements; it does not require it to be presented. |
 | Old EBITDA 2,145, if kept | No: includes investing income and deducts WWF | Yes (IFRS 18, paras 117, 119–120) | Reconcile to OPBDA: 1,985 + 140 + 40 − 20 = 2,145. OPBDA is not presented, so also reconcile it to operating profit: 1,685 + 280 + 20 = 1,985, without tax or NCI effects for that step (IFRS 18, para B140) |
 | Adjusted PAT | No | Yes | Profit excluding the vehicle gain, net of tax (ICAP, Saher data, p. 6) |
-| Covenant ratio, if published | Ratio, not an MPM (B116(c)) | Numerator only, if it is 2,145 (B117). The denominator, finance costs (410), is a subtotal of only expenses, so not an MPM (B116(a)) | Not an MPM if the numerator is OPBDA |
+| Covenant ratio, if published | No: a ratio is not an MPM (B116(c)) | Its numerator would be, if it is 2,145 (B117) | Finance costs (410) contain only expenses, so the denominator is not an MPM (B116(a)). Nothing is an MPM if the numerator is OPBDA |
 
 **The MPM note** (IFRS 18, paras 122–125, B136–B141) for Adjusted PAT, and for old EBITDA if kept:
 
@@ -256,7 +256,7 @@ Saher defines EBITDA as operating profit plus depreciation and amortisation (280
 | Reconciliation to the most directly comparable subtotal or total, with the amount for each line item | 123(c), B136–B140 | Adjusted PAT to profit for the year (1,060); old EBITDA to OPBDA (1,985), and OPBDA to operating profit (1,685) (B140) |
 | Income tax effect and non-controlling interest (NCI) effect of each reconciling item | 123(d), B141 | Item-specific tax effects (the 30 gain; and 140, 40, (20) if old EBITDA is kept) are not in the data, so not calculated. NCI: shown as nil on assumption A8 (the data mentions only an associate); to be confirmed. |
 | How the tax effect was determined | 123(e), B141 | State the method: statutory rate, reasonable pro rata, or another more appropriate method |
-| Changes to, additions of, or cessation of an MPM | 124 | Explain the change and the reasons; restate comparatives unless impracticable (IAS 8, paras 50–53) |
+| Changes to, additions of, or cessation of an MPM | 124 | Explain the change and the reasons; restate comparatives unless impracticable (IFRS 18, paras 124–125) |
 | Impracticability | 125 | Disclose that fact |
 
 From Q1 FY2028 the same note is needed in quarterly reports for measures used publicly (IFRS 18, paras 5, B120).
@@ -323,9 +323,7 @@ Actions are sequenced so that the ledger is mapped before any figure is restated
 | # | Title | Issuing body | Date | Knowledge file | URL |
 |---|---|---|---|---|---|
 | 6 | Reports of the Boards 2025 (Accounting Standards Board), pp. 162–163 | ICAP | 2025 | Reports-of-the-Boards-2025.pdf | — (cited by page) |
-| 7 | Applying IFRS: A closer look at IFRS 18 (pp. 3, 31, 127–128, 145–147) | EY | Updated April 2026 | ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
-| 8 | New IFRS Accounting Standard will aid investor analysis of companies' financial performance | IFRS Foundation (news release) | 9 April 2024 | — (online) | https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance.html |
-
+| 7 | Applying IFRS: A closer look at IFRS 18 (pp. 3, 5, 31, 127–128, 145–147) | EY | Updated April 2026 | ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
 *Background only, not cited:* IFRS_18_Final.pptx (ICAP CPD workshop, 18 September 2026); KPMG and BDO commentary on IFRS 18 and IAS 7.
 
 **How the sources were read.**
