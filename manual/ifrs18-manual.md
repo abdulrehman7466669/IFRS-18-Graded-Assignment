@@ -2,7 +2,7 @@
 
 **For:** Finance team: CFO, Financial Controller, Reporting Manager, Tax Manager
 **Purpose:** Move Saher's financial statements from IAS 1 to IFRS 18, step by step
-**Status:** Draft for review, revised after independent review (see `manual/manual-review-resolution-log.md`). Not for conversion to Word until approved.
+**Status:** Final, revised after independent review (see `manual/manual-review-resolution-log.md`); approved for Word on 11 December 2026.
 **Companion document:** the final paper, `paper/ifrs18-paper.docx`, *IFRS 18 Presentation and Disclosure in Financial Statements: what it means for Saher Distributors Limited*. It is the final version, revised on 11 December 2026 for the coordinated corrections recorded in the resolution log. Its Markdown source, `paper/ifrs18-paper.md`, has identical content. It is cited as (Paper, §x).
 
 Saher Distributors Limited is a fictional company. Saher figures are in PKR million and come only from `Saher-financial-data.docx`, cited by assignment page, e.g. (ICAP, Saher data, p. 6). Anything else is labelled *illustrative*. FY2026 figures stand in for the FY2027 comparative, because FY2027 has not yet closed (Paper, §9, assumption A5). The manual uses the paper's figures, classifications, judgements (J1–J4) and assumptions (A1–A8).
@@ -322,13 +322,13 @@ For each total, it gives the amount in each operating line item and lists any li
 4. **Controls.** Each row must add to its nature total. Each column must not exceed its function line. Impairment and write-down rows show reversals separately where they occur.
 5. If the impairment row is blank because no data was captured, it cannot be presented as nil. Escalate to the CFO, because OPBDA's para 118(b) status depends on it (section 5.4).
 
-| Para 83 total (ICAP, Saher data, p. 6) | Total | Cost of sales | Distribution | Administrative | Other operating expenses | Non-operating lines that include it | Row check |
+| Para 83 total (ICAP, Saher data, p. 6) | Total | Cost of sales | Distribution | Admin. | Other operating expenses | Non-operating lines that include it | Row check |
 |---|---|---|---|---|---|---|---|
 | Depreciation | 280 | ledger | ledger (vehicles) | ledger | — | ledger (none identified) | = 280 |
 | Amortisation | 20 | — | — | 20 (software) | — | none identified | = 20 |
 | Employee benefits, including WPPF (A3) | 1,150 | ledger | ledger (sales staff) | ledger (head office) | 50 (WPPF, illustrative) | none identified | = 1,150 |
-| Impairment losses and reversals (IAS 36) | **not provided** [U] | ledger | ledger | ledger | — | ledger | captured at T6 |
-| Inventory write-downs and reversals | 45 (no reversal data) | 45 | — | — | — | none identified | = 45 |
+| Impairment losses and reversals (IAS 36): **not provided** | [U] | ledger | ledger | ledger | — | ledger | captured at T6 |
+| Inventory write-downs and reversals (no reversal data) | 45 | 45 | — | — | — | none identified | = 45 |
 
 ### 5.2 Description of nature in each function line (para 82(b)) [R]
 
