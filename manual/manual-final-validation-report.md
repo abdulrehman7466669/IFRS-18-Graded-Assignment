@@ -9,7 +9,7 @@
 
 No separate rubric file exists in the repository; only `README.md` is there, and it holds no criteria. Brief 2's checks are therefore used as the rubric.
 **Change history:** `manual/manual-review-resolution-log.md`.
-**Word conversion:** the manual has not been converted to Word. Awaiting approval.
+**Word conversion:** converted to `manual/ifrs18-manual.docx` on 11 December 2026, after your approval, with the paper's formatting. Checked by `verify.js`: 1,728 text units, 0 missing; 110/110 citations; 33/33 tables; 23/23 headings. Word opened the file: 32 pages; the table of contents has 23 entries.
 
 ---
 
@@ -122,7 +122,7 @@ None of these was estimated.
 **Check 7 detail.**
 
 - **Parts:** timetable §2; mapping §3; restatement §4; notes §5; cash flow §6; quarterly §7; checklist §8 (task, owner, deadline, ☐); glossary §9.
-- **Word count:** 4,276 prose words excluding tables, references and the unverified items; 4,497 including those. Both are within 3,000–4,500.
+- **Word count:** 4,274 prose words excluding tables, references and the unverified items; 4,495 including those (recounted 12 December 2026, after the status-line edit). Both are within 3,000–4,500.
 - **References and unverified items:** both present.
 
 ## 5. Implementation readiness

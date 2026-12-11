@@ -113,3 +113,13 @@ The paper should not be treated as final until three things happen:
 3. The ledger supplies the WPPF/WWF split and the para 83 allocation (action 2).
 
 The paper has not been converted to .docx; that waits for the instruction that it is final.
+
+## 7. Update, 12 December 2026
+
+Sections 1–6 above record the state after the external review and are kept as written. Since then:
+
+- **Coordinated corrections.** Nine corrections (P1–P9) were made to the paper during the manual review. They are listed in `manual/manual-review-resolution-log.md`. No figure, assumption (A1–A8), judgement (J1–J4) or recommendation changed.
+- **Status.** The paper's status line now reads final, revised 11 December 2026. It is no longer a discussion draft.
+- **Word count.** 2,941 prose words, excluding tables and §9 onward (same method as check 9). This is within the 2,000–3,000 range.
+- **Word conversion.** `paper/ifrs18-paper.docx` was built from the revised Markdown. Checked by `verify.js`: 701 text units, 0 missing; 103/103 citations; 16/16 tables; 17/17 headings. Word opened the file: 17 pages; the table of contents has 17 entries.
+- **Sources outside the Knowledge folder.** IAS 8 (paras 28(f), 30–31) and IAS 34 (para 16A(m)) are now also cited from the online 2026 issued text, as well as IAS 12.2. The input list above is out of date on this point.
